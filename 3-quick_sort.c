@@ -42,7 +42,7 @@ swap_ints(array, size, &array[i], &array[j]);
 i++;
 }
 }
-if (i != hi)
+if (array[i] != array[hi])
 swap_ints(array, size, &array[i], &array[hi]);
 return (i);
 }
